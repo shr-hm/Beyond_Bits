@@ -1,0 +1,12 @@
+*.raw
+*.log
+*.vcd
+*.asv
+*.qdb
+*.qpg
+*.qtl
+*.pwl
+work/
+
+ask_modulation.txt
+recovered.txt
